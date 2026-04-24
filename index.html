@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NPTEL Quiz Part 1</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen active">
+            <div class="card">
+                <h1>NPTEL Quiz Part 1</h1>
+                <p>Test your knowledge with these 60 comprehensive questions on global goals, sustainability, and
+                    development.</p>
+
+                <div class="quiz-info">
+                    <div class="info-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                        <span>Estimated time: 30 mins</span>
+                    </div>
+                    <div class="info-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3">
+                            </path>
+                        </svg>
+                        <span>60 Questions</span>
+                    </div>
+                </div>
+
+                <button id="start-btn" class="primary-btn">Start Quiz</button>
+            </div>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="screen">
+            <div class="quiz-header">
+                <div class="progress-container">
+                    <div class="progress-bar" id="progress-bar"></div>
+                </div>
+                <div class="header-stats">
+                    <span id="question-tracker">Question 1 of 60</span>
+                    <div class="timer">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                        <span id="time-display">00:00</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2 id="question-text" class="question-text">Question goes here?</h2>
+                <div id="options-container" class="options-container">
+                    <!-- Options will be injected here -->
+                </div>
+            </div>
+
+            <div class="quiz-footer">
+                <button id="next-btn" class="primary-btn" disabled>Next Question</button>
+            </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-screen" class="screen">
+            <div class="card result-card">
+                <h2>Quiz Completed!</h2>
+                <div class="score-circle">
+                    <div class="score-text">
+                        <span id="score-display">0</span>
+                        <span class="score-total">/ 60</span>
+                    </div>
+                </div>
+                <p id="score-message" class="score-message">Great job!</p>
+                <div class="result-stats">
+                    <div class="stat-box">
+                        <span class="stat-label">Time Taken</span>
+                        <span id="time-taken-display" class="stat-value">00:00</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-label">Accuracy</span>
+                        <span id="accuracy-display" class="stat-value">0%</span>
+                    </div>
+                </div>
+                <button id="view-answers-btn" class="secondary-btn">Review Answers</button>
+                <button id="restart-btn" class="primary-btn">Restart Quiz</button>
+            </div>
+        </div>
+
+        <!-- Answers Review Screen -->
+        <div id="review-screen" class="screen">
+            <div class="quiz-header">
+                <h2>Review Answers</h2>
+                <button id="back-to-results-btn" class="secondary-btn btn-small">Back to Results</button>
+            </div>
+            <div id="review-container" class="review-container">
+                <!-- Review items will be injected here -->
+            </div>
+        </div>
+    </div>
+
+    <footer style="
+    text-align: center;
+    padding: 15px 0;
+    color: #6b7280;
+    font-size: 14px;
+    font-weight: 500;
+
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: transparent;
+">
+        Created with <span style="color: red;">❤️</span> by Harish
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
